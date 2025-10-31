@@ -1,0 +1,1 @@
+In n.json put the number of trials.in localConditions.json supply a dictionary with key formatted as follows: the first letter is the probability we are interested in finding, the latter letters are the given probabilities. In adj_list supply the adjacency list. Then, if you run main.py, you should get approx percentage of all the vertices. 
